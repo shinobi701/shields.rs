@@ -2,3 +2,5 @@
 *.js
 target
 !templates/*
+config.bat
+node_modules
